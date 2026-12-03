@@ -125,5 +125,17 @@ footer {
     section {
         padding: 1rem;
     }
+
+
+/* Wireframe images */
+section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    border: 1px solid #F7B8C8;
+    border-radius: 8px;
+}
+
 }
 
