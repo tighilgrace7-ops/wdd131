@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover beautiful flowers, their meanings, arrangements, and practical flower care tips at Tighil's Haven.">
+    <meta name="author" content="Grace Tighil">
+    <title>Tighil's Haven | Home</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/base.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    
+<header class="site-header">
+    <a class="brand" href="index.html">
+    <img src="logo.png" alt="Tighil's Haven floral logo">
+    <span>Tighil's Haven</span>
+</a>
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+          ☰
+    </button>
+
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="about.html">About Us</a>
+        <a href="care.html">Flower Care</a>
+    </nav>
+</header>
+
+
+    <main>
+        
+        
+<section class="hero">
+
+    <!-- Hero background photograph -->
+    <div class="hero-image">
+        <img
+            src="images/hero-bouquet.jpg"
+            alt=""
+            class="hero-background">
+    </div>
+
+    
+    <!-- Transparent flower bouquet -->
+    <img
+        src="images/flower-cutout.png"
+        alt="Pink flowers arranged in a glass jar with a rope bow"
+        class="hero-flower">
+
+    <!-- Hero text -->
+       <div class="hero-content">
+          <h1><strong> A Place Where Flowers <br> Tell Beautiful Stories </strong></h1>
+
+          <p>
+            Discover the beauty of flowers, explore their meanings,
+            and learn how to choose and care for blooms that make
+            every moment special.
+          </p>
+
+             <a class="button" href="flowers.html">Explore Flowers</a>
+
+        </div>
+
+        </section>
+        
+        <section class="popular-section">
+            <h2>Popular Flowers</h2>
+            <p>Discover some beautiful flowers and the stories they tell.</p>
+
+            <div class="flower-grid">
+                <article class="flower-card">
+                    <img src="images/rose.png"
+                         alt="Beautiful red roses"
+                         class="rose-image"
+                         loading="lazy">
+                    <h3>Rose</h3>
+                    <p>A symbol of love, beauty, and appreciation.</p>
+                    <a href="flowers.html#roses">Learn about roses</a>
+                </article>
+
+                <article class="flower-card">
+                    <img src="images/tulip.png"
+                         alt="Colourful tulips in bloom"
+                         class="tulip-image"
+                         loading="lazy">
+                    <h3>Tulip</h3>
+                    <p>A flower associated with perfect love and happiness.</p>
+                    <a href="flowers.html#tulips">Learn about tulips</a>
+                </article>
+
+                <article class="flower-card">
+                    <img src="images/sunflower.png"
+                         alt="Bright yellow sunflower"
+                         class="sunflower-image"
+                         loading="lazy">
+                    <h3>Sunflower</h3>
+                    <p>A cheerful symbol of warmth, loyalty, and joy.</p>
+                    <a href="flowers.html#sunflowers">Learn about sunflowers</a>
+                </article>
+
+                <article class="flower-card">
+                    <img src="images/lily.png"
+                         alt="Elegant white lilies"
+                         class="lily-image"
+                         loading="lazy">
+                    <h3>Lily</h3>
+                    <p>A graceful flower representing purity and renewal.</p>
+                    <a href="flowers.html#lilies">Learn about lilies</a>
+                </article>
+            </div>
+        </section>
+
+        <div class="home-panels">
+            <article class="about-panel">
+                <img src="images/about-flowers.png"
+                     alt="A carefully arranged collection of fresh flowers"
+                     loading="lazy">
+                <h2>About Tighil's Haven</h2>
+                <p>
+                    Tighil's Haven is a welcoming place for flower lovers.
+                    Explore flower varieties, discover their meanings,
+                    and find inspiration for expressing feelings through flowers.
+                </p>
+                <a href="flowers.html">Discover more</a>
+            </article>
+
+            <article class="feature-panel">
+                <img src="images/flower-arrangement.png"
+                     alt="A lovely floral arrangement for a special occasion"
+                     loading="lazy">
+                <h2>Flowers for Every Occasion</h2>
+                <p>
+                    From birthdays and weddings to anniversaries and
+                    thoughtful gifts, discover flowers that help make
+                    meaningful moments memorable.
+                </p>
+                <a href="flowers.html#occasions">Explore occasion ideas</a>
+            </article>
+
+            <section class="newsletter-panel">
+                <h2>Stay in Bloom</h2>
+                <p>
+                    Receive flower inspiration, seasonal ideas, and
+                    helpful care tips.
+                </p>
+
+                <form id="newsletter-form">
+                    <label for="visitor-name">Your name</label>
+                    <input type="text" id="visitor-name"
+                           name="visitor-name" autocomplete="name" required>
+
+                    <label for="visitor-email">Email address</label>
+                    <input type="email" id="visitor-email"
+                           name="visitor-email" autocomplete="email" required>
+
+                    <button type="submit">Subscribe</button>
+                    <p id="form-message" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">Tighil's Haven</a>
+        <p>A Place Where Flowers Tell Beautiful Stories</p>
+
+        <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="flowers.html">Flowers</a>
+            <a href="about.html">About Us</a>
+            <a href="care.html">Flower Care</a>
+            <a href="references.html">References</a>
+        </nav>
+
+        <p>&copy; 2026 💐 Tighil's Haven 💐 Grace Tighil</p>
+    </footer>
+</body>
+</html>

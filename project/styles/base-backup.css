@@ -1,0 +1,1730 @@
+/* Tighil's Haven - Main Stylesheet */
+
+
+/* =========================================
+   1. COLOUR SCHEME AND GENERAL SETTINGS
+========================================= */
+
+:root {
+    --primary-color: #365C45;
+    --secondary-color: #F3D9D9;
+    --accent-color: #B76E79;
+    --background-color: #FDF8F8;
+    --text-color: #333333;
+    --white-color: #FFFFFF;
+    --footer-color: #173D2B;
+}
+
+
+/* =========================================
+   2. RESET AND GENERAL PAGE STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    background-color: #FCEEEE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 5%;
+    gap: 1rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--footer-color);
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.main-nav a {
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 0.4rem 0;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--primary-color);
+}
+/* Hamburger button is hidden by default */
+.menu-toggle {
+    display: none;
+}
+
+
+/* =========================================
+   4. HOMEPAGE HERO SECTION
+========================================= */
+
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 400px;
+    padding: 3rem 8%;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.hero-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.hero-flower {
+    position: absolute;
+    right: 2%;
+    width: 70%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    z-index: 1;
+    transform: translateY(-20px);
+}
+
+.hero-content {
+    grid-column: 1;
+    text-align: left;
+    max-width: 550px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1,
+.hero-content h1 strong {
+    color: var(--footer-color);
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+
+/* =========================================
+   5. REUSABLE BUTTONS
+========================================= */
+
+.button {
+    display: inline-block;
+    background-color: #880E4F;
+    color: var(--white-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--footer-color);
+}
+
+
+/* =========================================
+   6. POPULAR FLOWERS SECTION
+========================================= */
+
+.popular-section {
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.popular-section h2 {
+    color: var(--footer-color);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.popular-section > p {
+    margin-bottom: 2rem;
+}
+
+.flower-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.flower-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.flower-card h3 {
+    color: var(--footer-color);
+    margin: 1rem 0 0.5rem;
+}
+
+.flower-card p {
+    padding: 0 1rem 1.25rem;
+}
+
+.flower-card a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin: auto 0 1rem;
+    text-decoration: underline;
+}
+
+.flower-card a:hover {
+    color: var(--accent-color);
+}
+
+
+/* =========================================
+   7. INNER PAGE HEADINGS AND CONTENT
+========================================= */
+
+.page-intro {
+    background-color: #FCEEEE;
+    text-align: center;
+    padding: 3rem 5%;
+}
+
+.page-intro h1 {
+    color: var(--footer-color);
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.page-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.about-content,
+.care-content,
+.references-content {
+    padding: 3rem 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-content h2,
+.care-content h2,
+.references-content h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.about-content p,
+.care-content p,
+.references-content p {
+    margin-bottom: 1.25rem;
+}
+
+
+/* =========================================
+   8. FLOWER CARE TIPS
+========================================= */
+
+.care-tip {
+    background-color: var(--white-color);
+    padding: 1.25rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.care-tip h3 {
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.care-reminder {
+    background-color: #F3D9D9;
+    text-align: center;
+    padding: 3rem 5%;
+}
+
+.care-reminder h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.care-reminder p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+}
+
+.care-reminder .button {
+    margin-top: 0.5rem;
+}
+
+
+/* =========================================
+   9. WEBSITE FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--footer-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2.5rem 5%;
+    margin-top: 2rem;
+}
+
+.footer-brand {
+    margin-bottom: 1.5rem;
+}
+
+.footer-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin: 0 auto 0.5rem;
+}
+
+.footer-brand h2 {
+    color: var(--white-color);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-brand p {
+    color: #F3D9D9;
+}
+
+.site-footer > p {
+    margin: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.site-footer > a {
+    color: #F3D9D9;
+    text-decoration: underline;
+}
+
+.site-footer > a:hover {
+    color: var(--white-color);
+}
+
+.site-footer nav a,
+.site-footer nav a:visited {
+    color: #FFF9F2;
+}
+
+
+/* =========================================
+   10. NEWSLETTER PANEL
+========================================= */
+
+.newsletter-panel {
+    background-color: #FCEEEE;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.newsletter-panel h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.newsletter-panel p {
+    margin-bottom: 1rem;
+}
+
+.newsletter-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.newsletter-panel label {
+    font-weight: 600;
+}
+
+.newsletter-panel input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #B76E79;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.newsletter-panel button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.newsletter-panel button:hover {
+    background-color: var(--footer-color);
+}
+
+#form-message {
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   11. ABOUT US PAGE
+========================================= */
+
+.about-content img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content article {
+    margin-bottom: 1.5rem;
+}
+
+.about-content article h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.about-message {
+    background-color: #FCEEEE;
+    text-align: center;
+    padding: 2.5rem 5%;
+    margin: 2rem 5%;
+    border-radius: 10px;
+}
+
+.about-message h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.about-message p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+}
+
+.about-message .button {
+    margin-top: 0.5rem;
+}
+
+
+/* =========================================
+   12. HOMEPAGE INFORMATION PANELS
+========================================= */
+
+.home-panels {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+}
+
+.about-panel,
+.feature-panel {
+    background-color: #FCEEEE;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.home-panels img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.home-panels h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.home-panels p {
+    margin-bottom: 1rem;
+}
+
+.home-panels a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-decoration: underline;
+}
+
+.home-panels a:hover {
+    color: var(--footer-color);
+}
+
+
+/* =========================================
+   13. FLOWER DETAILS PAGE
+========================================= */
+
+.flower-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+}
+
+.flower-details article {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.flower-details article h2 {
+    color: var(--footer-color);
+    margin: 1rem;
+}
+
+.flower-details article img {
+    display: block;
+    width: 4000%;
+    height: 500px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+
+.flower-details article p {
+    padding: 1rem;
+}
+
+
+/* =========================================
+   14. SPECIAL OCCASIONS SECTION
+========================================= */
+
+.occasion-section {
+    background-color: #FCEEEE;
+    padding: 2rem 5%;
+    margin: 1rem 5% 2rem;
+    border-radius: 10px;
+}
+
+.occasion-section h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.occasion-section p {
+    margin-bottom: 1rem;
+}
+
+.occasion-section ul {
+    padding-left: 1.5rem;
+}
+
+.occasion-section li {
+    margin-bottom: 0.75rem;
+}
+
+
+/* =========================================
+   15. KEYBOARD FOCUS ACCESSIBILITY
+========================================= */
+
+.newsletter-panel input:focus,
+.newsletter-panel button:focus-visible,
+.button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   16. DESKTOP LAYOUT
+========================================= */
+
+@media screen and (min-width: 768px) {
+
+    /* Desktop header */
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 5%;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        gap: 2rem;
+    }
+
+
+    /* Desktop homepage hero */
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+        padding: 4rem 8%;
+    }
+
+    .hero-content {
+        text-align: left;
+    }
+
+    .hero-content h1,
+    .hero-content h1 strong {
+        font-size: 2.8rem;
+    }
+
+    .hero-image img {
+        max-height: 450px;
+    }
+
+
+    /* Desktop popular flowers */
+
+    .flower-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+
+    /* Desktop homepage panels */
+
+    .home-panels {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: stretch;
+    }
+
+    .newsletter-panel {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Desktop flower details */
+
+    .flower-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Desktop About Us page */
+
+    .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+
+    /* Existing desktop flower-card image settings */
+
+    .flower-card img.sunflower-image {
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        object-position: center;
+    }
+
+    .flower-card img.rose-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.lily-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.tulip-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.flower-arrangement-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+
+/* =========================================
+   17. MOBILE LAYOUT
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    /* Mobile header */
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1rem 3%;
+        gap: 0.75rem;
+    }
+
+    .brand span {
+        font-size: 1.2rem;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        font-size: 1.8rem;
+        color: #365C45;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 0.75rem;
+    }
+
+    .site-header.menu-open .main-nav {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 0.9rem;
+    }
+
+
+    /* Mobile homepage hero */
+
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: 480px;
+        padding: 2rem 5%;
+    }
+
+    .hero-content {
+        max-width: 65%;
+        text-align: left;
+    }
+
+    .hero-content h1,
+    .hero-content h1 strong {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .hero-flower {
+        position: absolute;
+        right: 5%;
+        bottom: 0;
+        width: 38%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+        z-index: 1;
+    }
+
+
+    /* Mobile flower detail images */
+
+    .flower-details article img {
+        width: 100%;
+        height: 260px;
+        object-fit: contain;
+        object-position: center;
+    }
+}
+
+/* Tighil's Haven - Main Stylesheet */
+
+
+/* =========================================
+   1. COLOUR SCHEME AND GENERAL SETTINGS
+========================================= */
+
+:root {
+    --primary-color: #365C45;
+    --secondary-color: #F3D9D9;
+    --accent-color: #B76E79;
+    --background-color: #FDF8F8;
+    --text-color: #333333;
+    --white-color: #FFFFFF;
+    --footer-color: #173D2B;
+}
+
+
+/* =========================================
+   2. RESET AND GENERAL PAGE STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   3. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    background-color: #FCEEEE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 5%;
+    gap: 1rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--footer-color);
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.main-nav a {
+    color: var(--text-color);
+    font-weight: 600;
+    padding: 0.4rem 0;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--accent-color);
+}
+
+/* Hamburger button is hidden by default */
+.menu-toggle {
+    display: none;
+}
+
+
+/* =========================================
+   4. HOMEPAGE HERO SECTION
+========================================= */
+
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 400px;
+    padding: 3rem 8%;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.hero-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.hero-flower {
+    position: absolute;
+    right: 1%;
+    width: 100%;
+    height: 110%;
+    object-fit: contain;
+    object-position: right center;
+    z-index: 1;
+    transform: translateY(-15px);
+}
+
+.hero-content {
+    grid-column: 1;
+    text-align: left;
+    max-width: 550px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1,
+.hero-content h1 strong {
+    color: var(--footer-color);
+    font-size: 30rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+
+/* =========================================
+   5. REUSABLE BUTTONS
+========================================= */
+
+.button {
+    display: inline-block;
+    background-color: #C2185B;
+    color: var(--white-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--footer-color);
+}
+
+
+/* =========================================
+   6. POPULAR FLOWERS SECTION
+========================================= */
+
+.popular-section {
+    padding: 3rem 5%;
+    text-align: center;
+}
+
+.popular-section h2 {
+    color: var(--footer-color);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.popular-section > p {
+    margin-bottom: 2rem;
+}
+
+.flower-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.flower-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.flower-card h3 {
+    color: var(--footer-color);
+    margin: 1rem 0 0.5rem;
+}
+
+.flower-card p {
+    padding: 0 1rem 1.25rem;
+}
+
+.flower-card a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin: auto 0 1rem;
+    text-decoration: underline;
+}
+
+.flower-card a:hover {
+    color: var(--accent-color);
+}
+
+
+/* =========================================
+   7. INNER PAGE HEADINGS AND CONTENT
+========================================= */
+
+.page-intro {
+    background-color: #FCEEEE;
+    text-align: center;
+    padding: 3rem 5%;
+}
+
+.page-intro h1 {
+    color: var(--footer-color);
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.page-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.about-content,
+.care-content,
+.references-content {
+    padding: 3rem 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-content h2,
+.care-content h2,
+.references-content h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.about-content p,
+.care-content p,
+.references-content p {
+    margin-bottom: 1.25rem;
+}
+
+
+/* =========================================
+   8. FLOWER CARE TIPS
+========================================= */
+
+.care-tip {
+    background-color: var(--white-color);
+    padding: 1.25rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.care-tip h3 {
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.care-reminder {
+    background-color: #F3D9D9;
+    text-align: center;
+    padding: 3rem 5%;
+}
+
+.care-reminder h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.care-reminder p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+}
+
+.care-reminder .button {
+    margin-top: 0.5rem;
+}
+
+
+/* =========================================
+   9. WEBSITE FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--footer-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 2.5rem 5%;
+    margin-top: 2rem;
+}
+
+.footer-brand {
+    margin-bottom: 1.5rem;
+}
+
+.footer-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin: 0 auto 0.5rem;
+}
+
+.footer-brand h2 {
+    color: var(--white-color);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-brand p {
+    color: #F3D9D9;
+}
+
+.site-footer > p {
+    margin: 1rem 0;
+    font-size: 0.9rem;
+}
+
+.site-footer > a {
+    color: #F3D9D9;
+    text-decoration: underline;
+}
+
+.site-footer > a:hover {
+    color: var(--white-color);
+}
+
+
+/* =========================================
+   10. NEWSLETTER PANEL
+========================================= */
+
+.newsletter-panel {
+    background-color: #FCEEEE;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.newsletter-panel h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.newsletter-panel p {
+    margin-bottom: 1rem;
+}
+
+.newsletter-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.newsletter-panel label {
+    font-weight: 600;
+}
+
+.newsletter-panel input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #B76E79;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.newsletter-panel button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.newsletter-panel button:hover {
+    background-color: var(--footer-color);
+}
+
+#form-message {
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   11. ABOUT US PAGE
+========================================= */
+
+.about-content img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content article {
+    margin-bottom: 1.5rem;
+}
+
+.about-content article h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.about-message {
+    background-color: #FCEEEE;
+    text-align: center;
+    padding: 2.5rem 5%;
+    margin: 2rem 5%;
+    border-radius: 10px;
+}
+
+.about-message h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.about-message p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+}
+
+.about-message .button {
+    margin-top: 0.5rem;
+}
+
+
+/* =========================================
+   12. HOMEPAGE INFORMATION PANELS
+========================================= */
+
+.home-panels {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+}
+
+.about-panel,
+.feature-panel {
+    background-color: #FCEEEE;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.home-panels img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.home-panels h2 {
+    color: var(--footer-color);
+    margin-bottom: 0.75rem;
+}
+
+.home-panels p {
+    margin-bottom: 1rem;
+}
+
+.home-panels a {
+    display: inline-block;
+    color: #173D2B;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-decoration: underline;
+}
+
+.home-panels a:hover {
+    color: var(--accent-color);
+}
+
+
+/* =========================================
+   13. FLOWER DETAILS PAGE
+========================================= */
+
+.flower-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+}
+
+.flower-details article {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.flower-details article h2 {
+    color: var(--footer-color);
+    margin: 1rem;
+}
+
+.flower-details article img {
+    display: block;
+    width: 4000%;
+    height: 500px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+
+.flower-details article p {
+    padding: 1rem;
+}
+
+
+/* =========================================
+   14. SPECIAL OCCASIONS SECTION
+========================================= */
+
+.occasion-section {
+    background-color: #FCEEEE;
+    padding: 2rem 5%;
+    margin: 1rem 5% 2rem;
+    border-radius: 10px;
+}
+
+.occasion-section h2 {
+    color: var(--footer-color);
+    margin-bottom: 1rem;
+}
+
+.occasion-section p {
+    margin-bottom: 1rem;
+}
+
+.occasion-section ul {
+    padding-left: 1.5rem;
+}
+
+.occasion-section li {
+    margin-bottom: 0.75rem;
+}
+
+
+/* =========================================
+   15. KEYBOARD FOCUS ACCESSIBILITY
+========================================= */
+
+.newsletter-panel input:focus,
+.newsletter-panel button:focus-visible,
+.button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   16. DESKTOP LAYOUT
+========================================= */
+
+@media screen and (min-width: 768px) {
+
+    /* Desktop header */
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 5%;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        gap: 2rem;
+    }
+
+
+    /* Desktop homepage hero */
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        text-align: left;
+        padding: 4rem 8%;
+    }
+
+    .hero-content {
+        text-align: left;
+    }
+
+    .hero-content h1,
+    .hero-content h1 strong {
+        font-size: 3.2rem;
+    }
+
+    .hero-image img {
+        max-height: 450px;
+    }
+
+
+    /* Desktop popular flowers */
+
+    .flower-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+
+    /* Desktop homepage panels */
+
+    .home-panels {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: stretch;
+    }
+
+    .newsletter-panel {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Desktop flower details */
+
+    .flower-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* Desktop About Us page */
+
+    .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+
+    /* Existing desktop flower-card image settings */
+
+    .flower-card img.sunflower-image {
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        object-position: center;
+    }
+
+    .flower-card img.rose-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.lily-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.tulip-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .flower-card img.flower-arrangement-image {
+        display: block;
+        width: 2000%;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+    }
+}
+
+
+/* =========================================
+   17. MOBILE LAYOUT
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    /* Mobile header */
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 1rem 3%;
+        gap: 0.75rem;
+    }
+
+    .brand span {
+        font-size: 1.2rem;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        font-size: 1.8rem;
+        color: #365C45;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 0.75rem;
+    }
+
+    .site-header.menu-open .main-nav {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 0.9rem;
+    }
+
+
+    /*/* Mobile homepage hero */
+
+.hero {
+    grid-template-columns: 1fr;
+    min-height: 480px;
+    padding: 2rem 5%;
+}
+
+.hero-content {
+    order: 1;
+    max-width: 65%;
+    text-align: left;
+}
+
+.hero-content h1,
+.hero-content h1 strong {
+    font-size: 2rem;
+}
+
+.hero-content p {
+    font-size: 0.9rem;
+}
+
+.hero-flower {
+    order: 2;
+    position: relative;
+    left: auto;
+    bottom: auto;
+    display: block;
+    width: 75%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: contain;
+    object-position: left bottom;
+    justify-self: start;
+    margin-left: -5;
+    transform: none;
+}
+    /* Mobile flower detail images */
+
+    .flower-details article img {
+        display: block;
+        width: 100%;
+        height: 260px;
+        object-fit: contain;
+        object-position: center center;
+        margin: 0 auto;
+    }
+}
+
+
+/* =========================================
+   HOMEPAGE ENTRANCE ANIMATIONS
+========================================= */
+
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Hero write-up enters from the left */
+.hero-content {
+    animation: slideInFromLeft 1s ease-out both;
+}
+
+/* Flower image enters from the right */
+.hero-flower {
+    animation: slideInFromRight 1.2s ease-out both;
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .hero-content,
+    .hero-flower {
+        animation: none;
+    }
+}
+
+
